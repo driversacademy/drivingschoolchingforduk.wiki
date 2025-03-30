@@ -1,4 +1,4 @@
-If you are in Chingford and looking for a trusted driving school with experienced, patient instructors, Pro Drivers Academy is your right choice.
+If you are in Chingford and looking for a trusted driving school with experienced, patient instructors, [Pro Drivers Academy](https://tinyurl.com/prodriversacademy) is your right choice.
 As a leading Driving school Chingford, our curriculum includes both manual and automatic options, enabling you to choose the style that best fits your preferences.
 ## Services Offered By Pro Drivers Academy
 •	One To One Driving Tuition
@@ -11,7 +11,7 @@ As a leading Driving school Chingford, our curriculum includes both manual and a
 •	Intensive Courses
 ## Why Choose Pro Drivers Academy In Chingford?
 
-[Pro Drivers Academy](https://tinyurl.com/prodriversacademy) ensures that the learners get the maximum value from the money and the time they are spending. Each lesson is planned and delivered to achieve the progress goals.  Each driving lessons is customized and planned to specific requirement of learner. 
+Pro Drivers Academy ensures that the learners get the maximum value from the money and the time they are spending. Each lesson is planned and delivered to achieve the progress goals.  Each driving lessons is customized and planned to specific requirement of learner. 
 •	Pro Drivers Academy prioritize safety above all else, ensuring that our students learn the necessary skills to drive safely on the road.
 •	We understand that each student is unique, which is why we tailor our lessons to meet individual needs and learning styles.
 •	Our instructors are highly trained and experienced, providing top-quality instruction to help students become skilled and confident drivers.
